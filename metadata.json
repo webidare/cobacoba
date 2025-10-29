@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Studio",
+  "description": "An all-in-one application to generate, edit, and analyze images using the power of Google's Gemini models. Create stunning visuals from text, apply intelligent edits with simple commands, and gain deep insights from your photos.",
+  "requestFramePermissions": []
+}
